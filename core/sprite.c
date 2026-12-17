@@ -1346,7 +1346,7 @@ MakeMonster(void)
       break;
     }
   }
-  if (!done == 0)
+  if (!done)   /* was "!done == 0": the monster never showed up on dry maps */
     MonsterHere(60, 50);
 }
 
